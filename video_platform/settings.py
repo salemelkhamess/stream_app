@@ -137,8 +137,8 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 # Bunny.net Configuration
-BUNNY_API_KEY = os.environ.get('BUNNY_API_KEY', 'c9c4750b-6c08-4ff4-92d8d0f915ff-b896-4b51')
-BUNNY_LIBRARY_ID = os.environ.get('BUNNY_LIBRARY_ID', '638547')
+BUNNY_API_KEY = os.environ.get('BUNNY_API_KEY')
+BUNNY_LIBRARY_ID = os.environ.get('BUNNY_LIBRARY_ID')
 
 # CORS settings — allow all origins in development (Flutter connects from device IP)
 CORS_ALLOW_ALL_ORIGINS = True
